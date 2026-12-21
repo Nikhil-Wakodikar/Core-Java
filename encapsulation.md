@@ -2,7 +2,7 @@
 
 ## 1. What is Encapsulation?
 
-Encapsulation is an OOP principle that combines data (variables) and methods into a single class and restricts direct access to the object's internal data.
+Encapsulation is an OOP principle that binding charactistics (variables) and behaviour(methods) togather into a single class and restricts direct access to the object's internal data.
 
 **Key Points:**
 - Wraps data and methods inside a class.
